@@ -29,7 +29,7 @@ export default function Blog() {
 
   return (
     <>
-      <div className="bg-[#f4a63b] min-h-screen flex justify-center p-8">
+      <div className="bg-[#f4a63b] min-h-dvh flex justify-center p-8">
 
         <div className="bg-[#f5f6fa] rounded-[30px] w-full max-w-6xl px-12 py-10 shadow-2xl">
 

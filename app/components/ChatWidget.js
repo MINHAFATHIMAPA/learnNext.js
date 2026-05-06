@@ -104,7 +104,7 @@ export default function ChatWidget() {
         ...prev,
         {
           role: "bot",
-          text: "Analyzing your question..."
+          text: "Finding answer..."
         }
       ]);
 
@@ -129,7 +129,7 @@ export default function ChatWidget() {
         const data =
           await res.json();
 
-        // remove thinking message
+        // remove loading message
         setMessages((prev) => [
 
           ...prev.slice(0, -1),
@@ -165,7 +165,7 @@ export default function ChatWidget() {
       {/* 💬 CHAT BUTTON */}
       <div
         onClick={() => setOpen(!open)}
-        className="fixed bottom-6 right-6 bg-black text-white w-14 h-14 rounded-full flex items-center justify-center cursor-pointer shadow-lg hover:scale-105 transition z-50"
+        className="fixed bottom-4 right-4 bg-black text-white w-14 h-14 rounded-full flex items-center justify-center cursor-pointer shadow-lg hover:scale-105 transition z-50"
       >
         💬
       </div>
@@ -173,15 +173,15 @@ export default function ChatWidget() {
       {/* 🧠 CHAT BOX */}
       {open && (
 
-        <div className="fixed bottom-24 right-6 w-[370px] bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden z-50">
+        <div className="fixed bottom-20 right-2 sm:right-6 w-[95vw] sm:w-[370px] max-w-[370px] bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden z-50">
 
           {/* HEADER */}
-          <div className="p-4 border-b font-semibold text-xl">
+          <div className="p-4 border-b font-semibold text-lg sm:text-xl">
             NextLearn Assistant 🤖
           </div>
 
           {/* MESSAGES */}
-          <div className="flex-1 p-3 space-y-3 overflow-y-auto max-h-[400px]">
+          <div className="flex-1 p-3 space-y-3 overflow-y-auto max-h-[70vh]">
 
             {messages.map((msg, i) => (
 

@@ -21,7 +21,7 @@ export default function BlogDetail() {
 
   return (
     <>
-      <div className="bg-[#f4a63b] min-h-screen flex justify-center p-8">
+      <div className="bg-[#f4a63b] min-h-dvh flex justify-center p-8">
 
         <div className="bg-[#f5f6fa] rounded-[30px] w-full max-w-5xl px-12 py-10 shadow-2xl">
 
@@ -41,7 +41,7 @@ export default function BlogDetail() {
 
               {/* VIDEO */}
               <iframe
-                className="w-full h-[450px] rounded-2xl mt-10"
+                className="w-full h-[220px] sm:h-[320px] md:h-[450px] rounded-2xl mt-10"
                 src={post.video}
                 title={post.title}
                 allowFullScreen
